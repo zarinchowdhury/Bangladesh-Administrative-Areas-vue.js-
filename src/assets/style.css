@@ -1,0 +1,177 @@
+body{
+    background:#f8f9fa;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.hero{
+    background:#2f6f4f;
+    color:white;
+    border-radius:12px;
+    padding:50px;
+    text-align:center;
+    margin:30px auto;
+}
+
+.hero h1{
+    font-size:54px;
+    font-weight:bold;
+}
+
+.hero p{
+    font-size:24px;
+}
+
+.section-title{
+    color:#2f6f4f;
+    font-weight:bold;
+    margin:40px 0 25px;
+    border-bottom:2px solid #2f6f4f;
+    padding-bottom:10px;
+}
+
+.card{
+    transition:.3s;
+    border:none;
+    box-shadow:0 0 15px rgba(0,0,0,.08);
+}
+
+.card:hover{
+    transform:translateY(-4px);
+}
+
+.btn-success{
+    background:#5ea64d;
+    border:none;
+}
+
+.btn-primary{
+    background:#4d7ef5;
+}
+
+.card-header{
+
+font-size:32px;
+
+}
+
+.card-body{
+
+font-size:21px;
+
+}
+
+.card-footer{
+
+padding:18px;
+
+}
+
+.btn{
+
+padding:10px 18px;
+
+border-radius:6px;
+
+}
+
+.alert{
+
+font-size:28px;
+
+}
+
+.container{
+
+max-width:1400px;
+
+}
+
+a{
+
+text-decoration:none;
+
+}
+
+a:hover{
+
+text-decoration:underline;
+
+}
+
+.badge{
+
+font-size:14px;
+
+padding:8px 12px;
+
+}
+
+.card{
+
+border-radius:12px;
+
+overflow:hidden;
+
+}
+
+.card-header{
+
+background:#fff;
+
+font-size:24px;
+
+}
+
+.card-footer{
+
+background:#fff;
+
+}
+
+.card-body p{
+
+margin-bottom:12px;
+
+}
+
+.table th{
+
+width:180px;
+
+background:#f7f7f7;
+
+}
+
+.table td{
+
+vertical-align:middle;
+
+}
+
+.alert-success{
+
+background:#2f6f4f;
+
+color:white;
+
+border:none;
+
+}
+
+.map-wrapper{
+
+margin-top:10px;
+
+}
+
+.card{
+
+border-radius:10px;
+
+}
+
+.section-title{
+
+margin-top:50px;
+
+}
